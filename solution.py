@@ -6,7 +6,6 @@ def longest_valid_parentheses(s: str) -> int:
         if char == "(":
             stack.append(index)
         elif len(stack) == 1:
-            # A valid substring can't cross an unmatched closing parenthesis.
             stack[0] = index
         else:
             stack.pop()
